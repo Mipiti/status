@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-17T11:09:57.884Z",
+  "updatedAt": "2026-12-17T11:17:27.461Z",
   "components": {
     "web": {
       "status": "operational",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 4341,
-      "lastCheckedAt": "2026-12-17T11:09:57.884Z",
+      "consecutiveSuccesses": 4342,
+      "lastCheckedAt": "2026-12-17T11:17:27.461Z",
       "lastChangedAt": "2026-11-04T17:59:00.752Z"
     },
     "api": {
       "status": "operational",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 297,
-      "lastCheckedAt": "2026-12-17T11:09:57.884Z",
+      "consecutiveSuccesses": 298,
+      "lastCheckedAt": "2026-12-17T11:17:27.461Z",
       "lastChangedAt": "2026-12-15T14:53:11.206Z"
     }
   }
