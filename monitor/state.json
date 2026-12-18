@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-18T04:34:11.029Z",
+  "updatedAt": "2026-12-18T04:37:19.467Z",
   "components": {
     "web": {
       "status": "operational",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 4527,
-      "lastCheckedAt": "2026-12-18T04:34:11.029Z",
+      "consecutiveSuccesses": 4528,
+      "lastCheckedAt": "2026-12-18T04:37:19.467Z",
       "lastChangedAt": "2026-11-04T17:59:00.752Z"
     },
     "api": {
       "status": "major_outage",
-      "consecutiveFailures": 2,
-      "consecutiveSuccesses": 0,
-      "lastCheckedAt": "2026-12-18T04:34:11.029Z",
+      "consecutiveFailures": 0,
+      "consecutiveSuccesses": 1,
+      "lastCheckedAt": "2026-12-18T04:37:19.467Z",
       "lastChangedAt": "2026-12-18T04:34:11.029Z"
     }
   }
